@@ -13,11 +13,10 @@ CASEN no registra montos de gasto energético.
 | `casen_2024.dta` | CASEN — Ministerio de Desarrollo Social | 2024 | Ingresos del hogar |
 | `base-gastos-ix-epf-stata.dta` | IX EPF — INE | 2022 | Gasto mensual en gas |
 | `base-personas-ix-epf-stata.dta` | IX EPF — INE | 2022 | Ingresos y factor de expansión EPF |
-
-Los datos correspondientes a la carpeta raw se puedn descargar del siguien enlace:
+---
+Los datos correspondientes a la carpeta raw se pueden descargar del siguien enlace:
 https://drive.google.com/file/d/1Jf0p5hY0DX9qG7dPL2J3mpb52C0vY3Uo/view?usp=drive_link
 Y se deben ubicar en la carpeta data/raw
----
 
 ## Metodología
 
