@@ -16,8 +16,7 @@ CASEN no registra montos de gasto energético.
 
 Los datos correspondientes a la carpeta raw se puedn descargar del siguien enlace:
 https://drive.google.com/file/d/1Jf0p5hY0DX9qG7dPL2J3mpb52C0vY3Uo/view?usp=drive_link
-
-si se deben ubicar en la carpeta data/raw
+Y se deben ubicar en la carpeta data/raw
 ---
 
 ## Metodología
